@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Build outputs
+Frontend/build/
+Backend/dist/
+
+# Lock files (optional)
+package-lock.json
+
+# IDE
+.vscode/
+
+# Logs
+*.log

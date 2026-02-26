@@ -1,0 +1,145 @@
+body{ 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #333;
+    padding: 15px 5px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap:30px;
+    padding-right: 20px;
+    justify-content: flex-end;
+}
+nav ul li a{
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 18px; 
+    border-radius: 4px; 
+    font-weight: 500;
+    padding: 8px 12px; 
+}
+hr{
+    margin: 0;
+    border: none;
+    border-top: 2px solid #bdc3c7;
+}
+.active{
+  padding-inline-end: 870px;
+} 
+.container{
+   margin: 20px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.todoForm{
+    background-color: #ecf0f1;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.Input{
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.button{
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.button:hover{
+    background-color: #2980b9;
+}
+textarea.Input{
+    width: 300px;
+    min-height: 100px;
+    padding: 10px;
+    resize: vertical;
+    margin-bottom: 5px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.taskList{
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: auto;
+}
+.taskItem{
+    background-color: #ecf0f1;
+    padding: 15px 20px;
+    border-radius: 6px;
+    border-left: 5px solid #0b4d79;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+.title{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.task-description{
+    font-size: 16px;
+    color: #2d3131;
+    margin-bottom: 15px;
+    
+}
+.Delete-Item{
+    text-decoration: none;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.Delete-Item:hover{
+    background-color: #c0392b;
+}
+.Update-Item{
+    text-decoration: none;
+    background-color: #6334db;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.Update-Item:hover{
+    background-color: #29149f;
+}
+
+.deleteList{
+    background-color:#e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.deleteList:hover{
+ background-color: #c0392b;
+}
